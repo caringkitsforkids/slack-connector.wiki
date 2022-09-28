@@ -1,5 +1,3 @@
-# Configuration
-
 ## Obtaining an access token
 Access tokens are the keys to the Slack platform. An access token ties together the scopes and permissions an app has obtained, allowing it to read, write, and interact. You can read more about access tokens (Authentication tokens) in Slack [here](https://api.slack.com/authentication/token-types).
 
